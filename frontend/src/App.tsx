@@ -7,7 +7,7 @@ import Login from "./pages/Login";
 import Home from "./pages/Home";
 import Events from "./pages/Events";
 import GetPass from "./pages/GetPass";
-import EventDetail from "./pages/EventDetail";
+import { EventDetails } from "./pages/EventDetails";
 import Profile from "./pages/Profile";
 import NotFound from "./pages/NotFound";
 
@@ -23,7 +23,7 @@ const App = () => (
           <Route path="/login" element={<Login />} />
           <Route path="/" element={<Home />} />
           <Route path="/events" element={<Events />} />
-          <Route path="/event/:id" element={<EventDetail />} />
+          <Route path="/events/:eventId" element={<EventDetails />} />
           <Route path="/get-pass" element={<GetPass />} />
           <Route path="/passes" element={<Profile />} />
           <Route path="/profile" element={<Profile />} />
