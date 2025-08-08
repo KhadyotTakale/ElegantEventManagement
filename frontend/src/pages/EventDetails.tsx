@@ -17,7 +17,7 @@ export const EventDetails = () => {
     const fetchEvent = async () => {
       try {
         const res = await fetch(
-          "https://x8ki-letl-twmt.n7.xano.io/api:sCveXGAD/events",
+          "https://x8ki-letl-twmt.n7.xano.io/api:2duosZ1Y/events",
           {
             headers: {
               Authorization: AUTH_TOKEN,

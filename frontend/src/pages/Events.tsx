@@ -17,11 +17,11 @@ const Events = () => {
     const fetchEvents = async () => {
       try {
         const res = await fetch(
-          "https://x8ki-letl-twmt.n7.xano.io/api:sCveXGAD/events",
+          "https://x8ki-letl-twmt.n7.xano.io/api:2duosZ1Y/events",
           {
             headers: {
               "Content-Type": "application/json",
-              Authorization: `Bearer ${AUTH_TOKEN}`, // 👈 Add your token here
+              Authorization: `Bearer ${AUTH_TOKEN}`,
             },
           }
         );
